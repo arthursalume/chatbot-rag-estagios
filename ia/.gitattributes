@@ -1,0 +1,3 @@
+# PDFs são binários: o Git não deve converter quebras de linha neles
+# (no Windows, com core.autocrlf=true, a conversão corromperia o arquivo).
+*.pdf binary

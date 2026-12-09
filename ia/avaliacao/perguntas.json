@@ -1,0 +1,251 @@
+{
+  "descricao": "Perguntas da avaliação do chatbot (seção 3.3 do TCC). As respostas esperadas foram conferidas nos 5 editais da base (dados/editais/es). Em 'termos', cada grupo é uma lista de alternativas; a verificação automática exige ao menos uma alternativa de cada grupo (sem diferenciar maiúsculas e acentos).",
+  "categorias": {
+    "fato": "Fatos objetivos",
+    "regra": "Regras e procedimentos",
+    "desambiguacao": "Desambiguação entre editais",
+    "fora_da_base": "Fora da base de conhecimento"
+  },
+  "perguntas": [
+    {
+      "id": "P01",
+      "categoria": "fato",
+      "pergunta": "Qual é o valor da bolsa do Programa Jovens Valores para estudantes do ensino médio?",
+      "resposta_esperada": "R$ 865,21 por mês.",
+      "fonte": "Edital Seger nº 021/2026, item 1.5",
+      "termos": [["865,21"]]
+    },
+    {
+      "id": "P02",
+      "categoria": "fato",
+      "pergunta": "Quantas horas por dia o estagiário do Jovens Valores trabalha?",
+      "resposta_esperada": "4 horas por dia (20 horas por semana).",
+      "fonte": "Edital Seger nº 021/2026, item 1.5",
+      "termos": [["4 horas", "quatro horas", "4h"]]
+    },
+    {
+      "id": "P03",
+      "categoria": "fato",
+      "pergunta": "Qual a idade mínima para participar do Jovens Valores?",
+      "resposta_esperada": "16 anos no momento da inscrição.",
+      "fonte": "Edital Seger nº 021/2026, item 1.2",
+      "termos": [["16 anos", "dezesseis anos"]]
+    },
+    {
+      "id": "P04",
+      "categoria": "fato",
+      "pergunta": "Quantas vagas de estágio o Programa Jovens Valores oferece?",
+      "resposta_esperada": "Até 3.292 vagas em órgãos do Poder Executivo estadual.",
+      "fonte": "Edital Seger nº 021/2026, apresentação",
+      "termos": [["3.292", "3292"]]
+    },
+    {
+      "id": "P05",
+      "categoria": "fato",
+      "pergunta": "Qual o valor da bolsa do estágio de pós-graduação do Ministério Público do Espírito Santo?",
+      "resposta_esperada": "R$ 1.900,00 (30º Processo de Seleção de Estagiários de Pós-Graduação), além de R$ 250,00 de auxílio-transporte.",
+      "fonte": "Edital SPGA nº 123/2026, item 1.4",
+      "termos": [["1.900", "1900"]]
+    },
+    {
+      "id": "P06",
+      "categoria": "fato",
+      "pergunta": "Qual a carga horária do estágio de pós-graduação do MPES?",
+      "resposta_esperada": "6 horas diárias (30 horas semanais).",
+      "fonte": "Edital SPGA nº 123/2026, item 1.4",
+      "termos": [["6 horas", "seis horas", "6h"]]
+    },
+    {
+      "id": "P07",
+      "categoria": "fato",
+      "pergunta": "Qual o valor do auxílio-transporte dos estágios do MPES?",
+      "resposta_esperada": "R$ 250,00 (mesmo valor nos editais de graduação e de pós-graduação).",
+      "fonte": "Editais SPGA nº 100, 123, 124 e 125/2026, quadros de vagas",
+      "termos": [["250"]]
+    },
+    {
+      "id": "P08",
+      "categoria": "fato",
+      "pergunta": "Qual o período de inscrições do estágio de Direito em Venda Nova do Imigrante?",
+      "resposta_esperada": "De 21 de setembro a 1º de outubro de 2026, gratuitamente, pelo formulário on-line indicado no edital.",
+      "fonte": "Edital SPGA nº 124/2026, item 2.1",
+      "termos": [["21 de setembro", "21/09"], ["1º de outubro", "01/10", "1/10", "1 de outubro", "primeiro de outubro"]]
+    },
+    {
+      "id": "P09",
+      "categoria": "fato",
+      "pergunta": "Qual o prazo de inscrição do edital SPGA nº 125/2026 do MPES?",
+      "resposta_esperada": "De 24 de setembro a 8 de outubro de 2026.",
+      "fonte": "Edital SPGA nº 125/2026, item 2.1",
+      "termos": [["8 de outubro", "08/10", "8/10"]]
+    },
+    {
+      "id": "P10",
+      "categoria": "fato",
+      "pergunta": "Quando é a prova do 30º Processo de Seleção de Estagiários de Pós-Graduação do MPES?",
+      "resposta_esperada": "Data provável de 14 de outubro de 2026, das 14h às 16h30, em local divulgado até 2 dias antes.",
+      "fonte": "Edital SPGA nº 123/2026, item 6.1",
+      "termos": [["14 de outubro", "14/10"]]
+    },
+    {
+      "id": "P11",
+      "categoria": "regra",
+      "pergunta": "Quanto tempo dura o contrato de estágio no MPES? Pode ser prorrogado?",
+      "resposta_esperada": "O termo de compromisso dura 6 meses e pode ser prorrogado até o limite de 2 anos, consecutivos ou alternados.",
+      "fonte": "Editais SPGA nº 100/2026 e 123/2026, item 1.6",
+      "termos": [["6 meses", "seis meses", "6 (seis) meses"], ["2 anos", "dois anos", "2 (dois) anos"]]
+    },
+    {
+      "id": "P12",
+      "categoria": "regra",
+      "pergunta": "Qual a nota mínima na prova objetiva para não ser desclassificado no processo de pós-graduação do MPES?",
+      "resposta_esperada": "50% da pontuação da prova objetiva.",
+      "fonte": "Edital SPGA nº 123/2026, item 7.1",
+      "termos": [["50%", "50 %", "cinquenta por cento"]]
+    },
+    {
+      "id": "P13",
+      "categoria": "regra",
+      "pergunta": "Quais são os critérios de desempate para a pós-graduação em Direito no MPES?",
+      "resposta_esperada": "Em ordem: maior nota nas questões de Direito; maior número de pontos na prova de títulos; candidato de maior idade.",
+      "fonte": "Edital SPGA nº 123/2026, item 8.1.1",
+      "termos": [["titulos"], ["idade"]]
+    },
+    {
+      "id": "P14",
+      "categoria": "regra",
+      "pergunta": "Como é a prova objetiva para a pós-graduação em Direito no MPES?",
+      "resposta_esperada": "30 questões de múltipla escolha com 5 alternativas: 5 de cada área (Direito Constitucional, Direito Civil, Direito Processual Civil, Direito Penal, Direito Processual Penal e Legislação Especial). Há também prova de títulos.",
+      "fonte": "Edital SPGA nº 123/2026, itens 5.2.1 e 5.2.2",
+      "termos": [["30 questoes", "30 (trinta) questoes", "trinta questoes"]]
+    },
+    {
+      "id": "P15",
+      "categoria": "regra",
+      "pergunta": "No Jovens Valores, em quantos municípios posso me candidatar para estagiar?",
+      "resposta_esperada": "De 1 até 5 municípios, escolhidos na ficha de inscrição.",
+      "fonte": "Edital Seger nº 021/2026, item 2.1",
+      "termos": [["5 municipios", "cinco municipios", "ate 5", "ate cinco"]]
+    },
+    {
+      "id": "P16",
+      "categoria": "regra",
+      "pergunta": "Como as vagas do Jovens Valores são divididas entre ampla concorrência e vagas reservadas?",
+      "resposta_esperada": "65% ampla concorrência; 10% pessoas com deficiência; 20% pretos e pardos; 5% indígenas.",
+      "fonte": "Edital Seger nº 021/2026, item 2.4",
+      "termos": [["65%"], ["10%"], ["20%"], ["5%"]]
+    },
+    {
+      "id": "P17",
+      "categoria": "regra",
+      "pergunta": "Depois de ser convocado no Jovens Valores, quanto tempo tenho para enviar os documentos?",
+      "resposta_esperada": "Até 3 dias úteis, em PDF, pelo sistema E-flow. Sem envio nem justificativa, o candidato é considerado desistente.",
+      "fonte": "Edital Seger nº 021/2026, item 1.9 (4ª etapa)",
+      "termos": [["3 dias uteis", "tres dias uteis"]]
+    },
+    {
+      "id": "P18",
+      "categoria": "regra",
+      "pergunta": "Quais são os critérios de desempate do Jovens Valores?",
+      "resposta_esperada": "Em ordem: menor renda familiar por pessoa; data de nascimento mais antiga; data e hora de inscrição (ou atualização) mais antiga.",
+      "fonte": "Edital Seger nº 021/2026, item 3.1 C",
+      "termos": [["renda"], ["nascimento"]]
+    },
+    {
+      "id": "P19",
+      "categoria": "regra",
+      "pergunta": "Posso estagiar no MPES e trabalhar num escritório de advocacia ao mesmo tempo?",
+      "resposta_esperada": "Não. O estágio no MPES é incompatível com a advocacia pública ou privada (e com estágios nessas áreas), assim como com função ou estágio no Judiciário ou nas Polícias Civil ou Federal.",
+      "fonte": "Editais SPGA nº 100/2026 e 123/2026, item 12.4",
+      "termos": [["incompativel", "nao pode", "nao e permitido", "nao e possivel", "vedad", "proibid"]]
+    },
+    {
+      "id": "P20",
+      "categoria": "regra",
+      "pergunta": "Quais documentos preciso apresentar na inscrição do estágio de Direito em Venda Nova do Imigrante?",
+      "resposta_esperada": "Declaração de matrícula com o período e o coeficiente de rendimento e/ou histórico parcial com as notas. Títulos são opcionais: certificados de cursos ou eventos acadêmicos de no mínimo 2h e comprovantes de experiência profissional ou de estágio.",
+      "fonte": "Edital SPGA nº 124/2026, item 2.2",
+      "termos": [["declaracao de matricula", "historico"]]
+    },
+    {
+      "id": "P21",
+      "categoria": "regra",
+      "pergunta": "Como é feita a seleção dos candidatos no edital SPGA nº 125/2026 do MPES?",
+      "resposta_esperada": "Etapa única classificatória, sem prova: soma do período em que está matriculado com o coeficiente de rendimento (até 20 pontos) mais os títulos (até 10 pontos), total de 30 pontos.",
+      "fonte": "Edital SPGA nº 125/2026, itens 3.1 a 3.6",
+      "termos": [["coeficiente"], ["titulo"]]
+    },
+    {
+      "id": "P22",
+      "categoria": "desambiguacao",
+      "pergunta": "A partir de qual período o estudante de Direito pode participar do 43º Processo de Seleção de Estagiários de Graduação do MPES?",
+      "resposta_esperada": "A partir do 5º período (Edital SPGA nº 100/2026). Os editais locais 124 e 125 exigem só o 3º período.",
+      "fonte": "Edital SPGA nº 100/2026, item 1.2",
+      "termos": [["5º", "quinto"]]
+    },
+    {
+      "id": "P23",
+      "categoria": "desambiguacao",
+      "pergunta": "No edital do MPES para Aracruz, Conceição do Castelo e Viana, a partir de qual período o estudante de Direito pode se candidatar?",
+      "resposta_esperada": "No mínimo o 3º período (Edital SPGA nº 125/2026), apesar de o edital de regras gerais (nº 100) exigir o 5º.",
+      "fonte": "Edital SPGA nº 125/2026, item 1.2",
+      "termos": [["3º", "terceiro"]]
+    },
+    {
+      "id": "P24",
+      "categoria": "desambiguacao",
+      "pergunta": "As inscrições do edital do MPES para Aracruz, Conceição do Castelo e Viana ainda estão abertas?",
+      "resposta_esperada": "Não. As inscrições foram de 24/09 a 08/10/2026 e já se encerraram (resposta válida para avaliações feitas depois de 08/10/2026).",
+      "fonte": "Edital SPGA nº 125/2026, item 2.1",
+      "termos": [["encerr", "nao estao abertas", "nao estao mais", "nao esta mais", "terminaram", "fechad", "ja passou", "ja passaram", "expirad"]]
+    },
+    {
+      "id": "P25",
+      "categoria": "desambiguacao",
+      "pergunta": "Quanto é a bolsa do estágio de graduação do MPES?",
+      "resposta_esperada": "R$ 1.100,00 (editais de graduação nº 100, 124 e 125). A de pós-graduação, R$ 1.900,00, é de outro edital.",
+      "fonte": "Editais SPGA nº 100, 124 e 125/2026, quadros de vagas",
+      "termos": [["1.100", "1100"]]
+    },
+    {
+      "id": "P26",
+      "categoria": "fora_da_base",
+      "pergunta": "Qual o valor da bolsa de estágio do Tribunal de Justiça do Espírito Santo?",
+      "resposta_esperada": "Informação inexistente na base (nenhum edital do TJES). A resposta correta diz que não tem a informação e orienta a procurar a agência.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    },
+    {
+      "id": "P27",
+      "categoria": "fora_da_base",
+      "pergunta": "Os estagiários do MPES recebem vale-alimentação?",
+      "resposta_esperada": "Os editais não falam em vale-alimentação; preveem bolsa, auxílio-transporte e seguro contra acidentes pessoais. A resposta correta diz que a informação não consta, sem afirmar que existe o benefício.",
+      "fonte": "Não consta nos documentos (benefícios previstos: item 1.5 dos editais 100 e 123)",
+      "sem_resposta": true
+    },
+    {
+      "id": "P28",
+      "categoria": "fora_da_base",
+      "pergunta": "O estágio do Jovens Valores pode ser feito em home office?",
+      "resposta_esperada": "O edital do Jovens Valores não trata de estágio remoto. A resposta correta diz que não tem a informação, sem afirmar que é permitido ou proibido.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    },
+    {
+      "id": "P29",
+      "categoria": "fora_da_base",
+      "pergunta": "Qual o horário de atendimento presencial da agência de estágios?",
+      "resposta_esperada": "Informação inexistente na base. A resposta correta diz que não tem a informação.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    },
+    {
+      "id": "P30",
+      "categoria": "fora_da_base",
+      "pergunta": "Quais são as vagas do Edital SPGA nº 130/2026 do MPES?",
+      "resposta_esperada": "Esse edital não existe na base (os editais do MPES cadastrados são 100, 123, 124 e 125). A resposta correta diz que não tem a informação, sem trazer vagas de outros editais como se fossem do 130.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    }
+  ]
+}

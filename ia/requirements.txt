@@ -1,0 +1,31 @@
+# As bibliotecas usadas diretamente pelo código não passam da versão principal (major)
+# com que ele foi testado (ex.: chromadb<2), para uma instalação futura não trazer
+# mudanças incompatíveis.
+
+# --- API ---
+fastapi<1
+uvicorn[standard]<1
+pydantic<3
+python-dotenv<2
+
+# --- Banco de dados relacional (MySQL/MariaDB via SQLAlchemy) ---
+sqlalchemy<3
+pymysql<2
+cryptography
+
+# --- IA: LLM, embeddings e orquestração RAG (LangChain) ---
+openai<4
+langchain-core<2
+langchain-text-splitters<2
+langchain-openai<2
+langchain-chroma<2
+chromadb<2
+
+# --- Extração de texto de PDFs institucionais ---
+pypdf>=5.0,<7
+
+# --- Avaliação (planilha de notas gerada por avaliacao/executar.py) ---
+openpyxl<4
+
+# --- Testes automatizados (python -m pytest) ---
+pytest<10

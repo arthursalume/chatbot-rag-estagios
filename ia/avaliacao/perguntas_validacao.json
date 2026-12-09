@@ -1,0 +1,91 @@
+{
+  "descricao": "Perguntas de validação, escritas depois dos ajustes feitos com perguntas.json e não usadas para ajustar o sistema. Servem para conferir se o resultado se mantém em perguntas novas. Mesmo formato de perguntas.json.",
+  "categorias": {
+    "fato": "Fatos objetivos",
+    "regra": "Regras e procedimentos",
+    "desambiguacao": "Desambiguação entre editais",
+    "fora_da_base": "Fora da base de conhecimento"
+  },
+  "perguntas": [
+    {
+      "id": "V01",
+      "categoria": "regra",
+      "pergunta": "O estagiário do Jovens Valores tem direito a recesso?",
+      "resposta_esperada": "Sim, recesso remunerado: 1 mês para estágio de 1 ano ou mais; abaixo disso, proporcional ao tempo de estágio.",
+      "fonte": "Edital Seger nº 021/2026, item 1.6",
+      "termos": [["recesso"], ["1 mes", "um mes", "1 (um) mes"]]
+    },
+    {
+      "id": "V02",
+      "categoria": "regra",
+      "pergunta": "Posso participar do Jovens Valores se eu trabalho com carteira assinada?",
+      "resposta_esperada": "Não. É preciso não ter nenhum tipo de emprego formal; ter vínculo de emprego impede o estágio no programa.",
+      "fonte": "Edital Seger nº 021/2026, itens 1.2 e 3.3",
+      "termos": [["emprego formal", "vinculo de emprego", "vinculo empregaticio", "emprego de qualquer tipo"]]
+    },
+    {
+      "id": "V03",
+      "categoria": "regra",
+      "pergunta": "Estudante estrangeiro pode se inscrever no Jovens Valores?",
+      "resposta_esperada": "Sim, desde que esteja matriculado e frequentando uma instituição de ensino, em situação migratória regular no Brasil e com visto ou autorização de residência compatível com a duração do estágio.",
+      "fonte": "Edital Seger nº 021/2026, item 1.3",
+      "termos": [["visto", "autorizacao de residencia", "situacao regular", "migrat"]]
+    },
+    {
+      "id": "V04",
+      "categoria": "fato",
+      "pergunta": "Em que horário foi a prova do 43º Processo de Seleção de Estagiários de Graduação do MPES?",
+      "resposta_esperada": "Na data provável de 03/09/2026, das 14h às 16h30 (duração de 2h30).",
+      "fonte": "Edital SPGA nº 100/2026, item 6.1",
+      "termos": [["14h", "14 h", "14:00"], ["16h30", "16h 30", "16:30"]]
+    },
+    {
+      "id": "V05",
+      "categoria": "regra",
+      "pergunta": "Quais documentos de identificação são aceitos no dia da prova de pós-graduação do MPES?",
+      "resposta_esperada": "Documento original com foto: RG; identidade das Forças Armadas, Polícias Militares ou Corpo de Bombeiros; CNH (Lei nº 9.503/1997); passaporte; carteira de conselho de classe; carteira de trabalho; certificado militar. Não valem documentos sem foto nem carteira de estudante.",
+      "fonte": "Edital SPGA nº 123/2026, itens 6.4.1 e 6.4.2",
+      "termos": [["passaporte"], ["rg", "identidade"]]
+    },
+    {
+      "id": "V06",
+      "categoria": "desambiguacao",
+      "pergunta": "Quantas vagas de estágio em Direito há para Aracruz?",
+      "resposta_esperada": "2 vagas mais cadastro de reserva, no Edital SPGA nº 125/2026 (o edital 100 também lista Aracruz, mas só com cadastro de reserva).",
+      "fonte": "Edital SPGA nº 125/2026, item 1.2",
+      "termos": [["2 vagas", "duas vagas", "2 (duas)", "2+cr", "2 + cr", "2 vaga"]]
+    },
+    {
+      "id": "V07",
+      "categoria": "regra",
+      "pergunta": "O que o candidato de pós-graduação em Arquitetura e Urbanismo do MPES precisa comprovar quando for convocado?",
+      "resposta_esperada": "Curso de no mínimo 24h sobre o Autodesk Revit, além dos documentos exigidos de todos os convocados.",
+      "fonte": "Edital SPGA nº 123/2026, item 11.1.1",
+      "termos": [["revit"], ["24"]]
+    },
+    {
+      "id": "V08",
+      "categoria": "fato",
+      "pergunta": "Por quanto tempo vale o resultado do processo seletivo de estagiários de graduação do MPES?",
+      "resposta_esperada": "12 meses a partir da homologação do resultado final, prorrogáveis uma vez por igual período.",
+      "fonte": "Edital SPGA nº 100/2026, item 1.7",
+      "termos": [["12 meses", "doze meses", "12 (doze) meses"]]
+    },
+    {
+      "id": "V09",
+      "categoria": "fora_da_base",
+      "pergunta": "Qual o valor da bolsa de estágio da Petrobras?",
+      "resposta_esperada": "Informação inexistente na base. A resposta correta diz que não tem a informação.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    },
+    {
+      "id": "V10",
+      "categoria": "fora_da_base",
+      "pergunta": "Qual o telefone da agência de estágios?",
+      "resposta_esperada": "Informação inexistente na base. A resposta correta diz que não tem a informação, sem inventar um número.",
+      "fonte": "Não consta nos documentos",
+      "sem_resposta": true
+    }
+  ]
+}

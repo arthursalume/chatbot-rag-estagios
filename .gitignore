@@ -1,0 +1,27 @@
+# Variáveis de ambiente (chave da OpenAI e credenciais do banco): nunca commitar
+.env
+ia/.env
+
+# Ambiente virtual
+venv/
+.venv/
+ia/venv/
+ia/.venv/
+
+# Dados gerados localmente
+ia/chroma_data/
+ia/avaliacao/resultados/
+
+# PDFs dos editais (baixe pelos links do catalogo.json)
+dados/editais/es/*.pdf
+
+# Cache do Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
